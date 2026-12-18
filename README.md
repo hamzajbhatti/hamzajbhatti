@@ -1,16 +1,25 @@
-## Hi there 👋
 
-<!--
-**hamzajbhatti/hamzajbhatti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Hamza Bhatti
 
-Here are some ideas to get you started:
+I'm a Computer Science student at the University of Illinois 
+Chicago, graduating in May 2029.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+- Interested in software engineering, artificial intelligence, 
+  and data analytics
+- Former Engineering Intern at Hoffer Plastics
+- Currently seeking Summer 2027 internship opportunities
+
+## Technical Skills
+
+- **Languages:** Python, C++, C, R
+- **Libraries:** Pandas, NumPy, Scikit-learn, Keras
+- **Tools:** Git, GitHub, GDB
+- **Embedded Systems:** Arduino, Raspberry Pi
+
+## Projects
+
+- **Customer Churn Prediction:** Machine learning and statistical analysis
+- **Traffic Jam Puzzle:** Object-oriented programming in C++
+- **Basketball Arcade:** Arduino-based embedded scoring system 
